@@ -1,0 +1,170 @@
+{
+  "biomed_integration/__init__.py": {
+    "origin": "outputs/module05_integration/biomed_integration/__init__.py",
+    "sha256": "98a92c53c2f12a4f1d465c335346ab19649b24ad56278afc6338527f77525efc",
+    "packaged_sha256": "98a92c53c2f12a4f1d465c335346ab19649b24ad56278afc6338527f77525efc"
+  },
+  "biomed_integration/main.py": {
+    "origin": "outputs/module05_integration/biomed_integration/main.py",
+    "sha256": "68617a9e1734b340a850dedd2afd4e5b50be2356ed23de84350fda3a3dbcb5f1",
+    "packaged_sha256": "68617a9e1734b340a850dedd2afd4e5b50be2356ed23de84350fda3a3dbcb5f1"
+  },
+  "biomed_integration/repository.py": {
+    "origin": "outputs/module05_integration/biomed_integration/repository.py",
+    "sha256": "636b8ace6e0f65d8ba025787433707d89f8ac810abf36d62a2d5da9c3e0bbe92",
+    "packaged_sha256": "636b8ace6e0f65d8ba025787433707d89f8ac810abf36d62a2d5da9c3e0bbe92"
+  },
+  "biomed_integration/service.py": {
+    "origin": "outputs/module05_integration/biomed_integration/service.py",
+    "sha256": "28b9c40746506c90b9010995c0312efd31637a5331085d3bd32f595ce8da09b8",
+    "packaged_sha256": "28b9c40746506c90b9010995c0312efd31637a5331085d3bd32f595ce8da09b8"
+  },
+  "biomed_integration/retrieval.py": {
+    "origin": "outputs/module05_integration/biomed_integration/retrieval.py",
+    "sha256": "b19ca2c9a1dfd5d0babc047d1eb29a4c650f8ee987b671ee7d0e8f268505b18e",
+    "packaged_sha256": "b19ca2c9a1dfd5d0babc047d1eb29a4c650f8ee987b671ee7d0e8f268505b18e"
+  },
+  "biomed_integration/retrieval_app.py": {
+    "origin": "outputs/module05_integration/biomed_integration/retrieval_app.py",
+    "sha256": "206a4380fb0ed55f87afa5a28297e5917a703a2050b30b2849097d181a23074c",
+    "packaged_sha256": "206a4380fb0ed55f87afa5a28297e5917a703a2050b30b2849097d181a23074c"
+  },
+  "biomed_rag/__init__.py": {
+    "origin": "outputs/module05_lesson03_rag_integration_v2/biomed_rag/__init__.py",
+    "sha256": "7655e0d095d1eb1d0afc7918f27db03ab31794a967e96fcb83cb64afce8bc4e5",
+    "packaged_sha256": "7655e0d095d1eb1d0afc7918f27db03ab31794a967e96fcb83cb64afce8bc4e5"
+  },
+  "biomed_rag/schemas.py": {
+    "origin": "outputs/module05_lesson03_rag_integration_v2/biomed_rag/schemas.py",
+    "sha256": "4a185d984b8912a0b75fcdef58800ce67a952ad1003de2e2fd9209daf50c826a",
+    "packaged_sha256": "4a185d984b8912a0b75fcdef58800ce67a952ad1003de2e2fd9209daf50c826a"
+  },
+  "biomed_rag/evidence.py": {
+    "origin": "outputs/module05_lesson03_rag_integration_v2/biomed_rag/evidence.py",
+    "sha256": "9e17935944b13d9cedfb96e2dd5d2244ab1aee2588e7e46989364182f1fdfe29",
+    "packaged_sha256": "9e17935944b13d9cedfb96e2dd5d2244ab1aee2588e7e46989364182f1fdfe29"
+  },
+  "biomed_rag/provider.py": {
+    "origin": "outputs/module05_lesson03_rag_integration_v2/biomed_rag/provider.py",
+    "sha256": "c6602ba475469583468f86c3ccea4574071feed2a2eb2768ff9d1a5560acccb1",
+    "packaged_sha256": "c6602ba475469583468f86c3ccea4574071feed2a2eb2768ff9d1a5560acccb1"
+  },
+  "biomed_rag/service.py": {
+    "origin": "outputs/module05_lesson03_rag_integration_v2/biomed_rag/service.py",
+    "sha256": "6d1afdb8a26ef2a1399062483d031c15f40dd129c8b154f72a93a10ddbcc0258",
+    "packaged_sha256": "6d1afdb8a26ef2a1399062483d031c15f40dd129c8b154f72a93a10ddbcc0258"
+  },
+  "biomed_rag/api.py": {
+    "origin": "outputs/module05_lesson03_rag_integration_v2/biomed_rag/api.py",
+    "sha256": "0b7057e18e449d44eba628c3961932bf9783c4f494c4d581d4acd83302a2273d",
+    "packaged_sha256": "0b7057e18e449d44eba628c3961932bf9783c4f494c4d581d4acd83302a2273d"
+  },
+  "biomed_agent04/__init__.py": {
+    "origin": "outputs/module05_lesson04_agent_integration/biomed_agent04/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "biomed_agent04/core.py": {
+    "origin": "outputs/module05_lesson04_agent_integration/biomed_agent04/core.py",
+    "sha256": "4e7fed06e1ba5c02b07bc247c7450349f36793e0f0dcd048f20c27fa937a800f",
+    "packaged_sha256": "4e7fed06e1ba5c02b07bc247c7450349f36793e0f0dcd048f20c27fa937a800f"
+  },
+  "biomed_agent04/mcp_bridge.py": {
+    "origin": "outputs/module05_lesson04_agent_integration/biomed_agent04/mcp_bridge.py",
+    "sha256": "6474c3458d48fd4a38b0a52390298daa42c26d323e9564acf698d726ef479ce5",
+    "packaged_sha256": "6474c3458d48fd4a38b0a52390298daa42c26d323e9564acf698d726ef479ce5"
+  },
+  "src/bm25_search.py": {
+    "origin": "src/bm25_search.py",
+    "sha256": "161e9cf690469e38e1dbd3c24304e40fdd5b17f22468dbb1a91d1107947b76e1",
+    "packaged_sha256": "161e9cf690469e38e1dbd3c24304e40fdd5b17f22468dbb1a91d1107947b76e1"
+  },
+  "src/semantic_search.py": {
+    "origin": "src/semantic_search.py",
+    "sha256": "939d0b669ebd0d18dfd06d73f81d406dbc628fea4dfe8940170ba898d46a1aa7",
+    "packaged_sha256": "939d0b669ebd0d18dfd06d73f81d406dbc628fea4dfe8940170ba898d46a1aa7"
+  },
+  "src/hybrid_search.py": {
+    "origin": "src/hybrid_search.py",
+    "sha256": "ad41d3b25b2900ed5d3f709c5daab23f32815a0d90f3e503b5d412010d5a56bf",
+    "packaged_sha256": "ad41d3b25b2900ed5d3f709c5daab23f32815a0d90f3e503b5d412010d5a56bf"
+  },
+  "src/reranker.py": {
+    "origin": "src/reranker.py",
+    "sha256": "fee63a2628e39f5b7e72e54ab4a95ebdb3dac82ce3a25f303db00fb5a9deb8f5",
+    "packaged_sha256": "fee63a2628e39f5b7e72e54ab4a95ebdb3dac82ce3a25f303db00fb5a9deb8f5"
+  },
+  "src/query_rewriter.py": {
+    "origin": "src/query_rewriter.py",
+    "sha256": "fefff3b031dbd4a1ca41fbcae52292b1cc5a7311a42a604ec946a46644ffcede",
+    "packaged_sha256": "fefff3b031dbd4a1ca41fbcae52292b1cc5a7311a42a604ec946a46644ffcede"
+  },
+  "src/agent_tools.py": {
+    "origin": "src/agent_tools.py",
+    "sha256": "5f0ca57ed068ff5fdc1ad0cbcb59c304c28fa22c610c045010af0160fff8c696",
+    "packaged_sha256": "5f0ca57ed068ff5fdc1ad0cbcb59c304c28fa22c610c045010af0160fff8c696"
+  },
+  "frontend/client.py": {
+    "origin": "outputs/module05_lesson05_frontend/client.py",
+    "sha256": "606233d75a1bc3d666373a5433c6012d43158ca478d6f84fe538e783d27bb488",
+    "packaged_sha256": "606233d75a1bc3d666373a5433c6012d43158ca478d6f84fe538e783d27bb488"
+  },
+  "frontend/studio.py": {
+    "origin": "outputs/module05_lesson05_frontend/studio.py",
+    "sha256": "67016089cbc1395f7a473d97c0f05b7011e3159993fdefade05539bee73ab02e",
+    "packaged_sha256": "d816d65e4eedf84470f0acd553c405d617fe709b6adccb2d2f133c8afc64a987"
+  },
+  "evaluation/biomed_eval06.py": {
+    "origin": "outputs/module05_lesson06_evaluation/biomed_eval06.py",
+    "sha256": "194ebad259c75b73b4c0a651994ff3ec27b98d2aed7c847c1ce5c2bb0f5536d4",
+    "packaged_sha256": "194ebad259c75b73b4c0a651994ff3ec27b98d2aed7c847c1ce5c2bb0f5536d4"
+  },
+  ".gitignore": {
+    "origin": "generated_in_release",
+    "packaged_sha256": "4dc6251cd54d412141299854f2c63f8a70c548d8a9afd06fa073300b98b46dc4"
+  },
+  "PORTFOLIO.md": {
+    "origin": "generated_in_release",
+    "packaged_sha256": "153756a264d662091dfc5b446b05972b2db1dd7952f212f9c38bb96c77e967bf"
+  },
+  "README.md": {
+    "origin": "generated_in_release",
+    "packaged_sha256": "720d14ef63fb06d1db3d9fd0fdc814f552a06d377cbc108f634a5c898df34d09"
+  },
+  "RELEASE_CHECKLIST.md": {
+    "origin": "generated_in_release",
+    "packaged_sha256": "6b46665105a0308628eb2ec5e41c74704faead815db04c515908c15f4b087c8d"
+  },
+  "launch_studio.py": {
+    "origin": "generated_in_release",
+    "packaged_sha256": "f27ba07d715f283fc0b24345681a7c7e2aff51bd549013791fa5b42152fa39bd"
+  },
+  "make_demo_data.py": {
+    "origin": "generated_in_release",
+    "packaged_sha256": "a5194cdb8a5b72c58ae4f645ce5f7ccd7e17cb5e980fbf1779d20ef61ddfe8b9"
+  },
+  "mcp_server.py": {
+    "origin": "generated_in_release",
+    "packaged_sha256": "ae87d6c778fa34ea7c66f9b1083540f87235fd07c044cf957d4919e91eb972c9"
+  },
+  "release_api.py": {
+    "origin": "generated_in_release",
+    "packaged_sha256": "c7d1ac3cf86757eb0da6f68be84c76e6359b67cbf764d97c6d23d63a71464cee"
+  },
+  "requirements.txt": {
+    "origin": "generated_in_release",
+    "packaged_sha256": "9a4fc607946bd1b2a288bc45e6b6287a3a2be987f4748fe228ca2ff4d49d082e"
+  },
+  "smoke_release.py": {
+    "origin": "generated_in_release",
+    "packaged_sha256": "9ac809327399d1f3748d7adf8ebdf7b1a806cb5e9b97a0a5a2f58f9be1d387d3"
+  },
+  "src/__init__.py": {
+    "origin": "generated_in_release",
+    "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "tests/test_release.py": {
+    "origin": "generated_in_release",
+    "packaged_sha256": "bc8720aa8eae7f32e9e9666c376421fa936d8d86d4761eaf74b636951f3bebd9"
+  }
+}

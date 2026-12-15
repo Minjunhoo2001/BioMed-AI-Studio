@@ -1,0 +1,13 @@
+fastapi==0.165.2
+pydantic==2.14.4
+httpx==0.29.0
+uvicorn==0.55.0
+streamlit==1.68.0
+sentence-transformers==6.3.0
+huggingface-hub==2.5.0
+numpy==2.4.6
+pandas==3.1.1
+requests==2.34.2
+mcp==1.30.0
+pytest==9.2.0
+torch==2.11.0+cu128
