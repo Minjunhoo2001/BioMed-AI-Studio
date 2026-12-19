@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="622" viewBox="0 0 1200 622" role="img">
+<title>BioMed AI Studio RC8.2 architecture</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5EEAD4"/></marker></defs>
+<rect width="1200" height="622" rx="24" fill="#101F35"/>
+<g font-family="Arial,sans-serif">
+<text x="42" y="51" font-size="30" font-weight="700" fill="#F5FFFC">System architecture</text>
+<text x="42" y="78" font-size="16" fill="#A7B9CA">Local biomedical research · RC8.2 · single-workstation deployment</text>
+<g fill="#193B4D" stroke="#5EEAD4" stroke-opacity=".65">
+<rect x="390" y="101" width="420" height="64" rx="12"/><rect x="390" y="190" width="420" height="64" rx="12"/>
+</g>
+<g text-anchor="middle" fill="#F5FFFC" font-size="22" font-weight="700">
+<text x="600" y="130">Streamlit workspace</text><text x="600" y="220">FastAPI loopback</text></g>
+<g text-anchor="middle" font-size="15" fill="#B8CBD6"><text x="600" y="151">Nine research workspaces</text><text x="600" y="242">Local API · request validation</text></g>
+<g stroke="#5EEAD4" stroke-width="2.4" fill="none" stroke-opacity=".78" marker-end="url(#a)"><path d="M600 165V190"/><path d="M600 254V292H139V324"/><path d="M600 292H369V324"/><path d="M600 292V324"/><path d="M600 292H831V324"/><path d="M600 292H1061V324"/></g>
+<g fill="#1B3749" stroke="#477C87">
+<rect x="35" y="324" width="208" height="116" rx="12"/><rect x="265" y="324" width="208" height="116" rx="12"/><rect x="496" y="324" width="208" height="116" rx="12"/><rect x="727" y="324" width="208" height="116" rx="12"/><rect x="957" y="324" width="208" height="116" rx="12"/></g>
+<g font-size="18" font-weight="700" fill="#F5FFFC" text-anchor="middle">
+<text x="139" y="357">PubMed discovery</text><text x="369" y="357">Hybrid retrieval</text><text x="600" y="357">Evidence RAG</text><text x="831" y="357">Research Agent</text><text x="1061" y="357">Data extraction</text></g>
+<g fill="#B8CBD6" font-size="14" text-anchor="middle">
+<text x="139" y="383">ESearch / EFetch</text><text x="139" y="405">Preview · selective import</text><text x="139" y="425">NCBI + writable snapshot</text>
+<text x="369" y="383">BM25 · E5 · RRF · rerank</text><text x="369" y="405">Multilingual retrieval</text><text x="369" y="425">Incremental vector cache</text>
+<text x="600" y="383">Retrieval + Ollama</text><text x="600" y="405">PMID + quote checks</text><text x="600" y="425">Abstention</text>
+<text x="831" y="383">Bounded tool calls</text><text x="831" y="405">Direct / MCP stdio</text><text x="831" y="425">Trace + draft</text>
+<text x="1061" y="383">Numeric parser + LLM</text><text x="1061" y="405">HR / OR / RR · 95% CI</text><text x="1061" y="425">Human review</text></g>
+<text x="42" y="481" font-size="17" font-weight="700" fill="#83E6D6">LOCAL DATA &amp; MODEL SERVICES</text>
+<g fill="#152D40" stroke="#426A7A">
+<rect x="35" y="498" width="267" height="81" rx="11"/><rect x="322" y="498" width="267" height="81" rx="11"/><rect x="609" y="498" width="267" height="81" rx="11"/><rect x="896" y="498" width="269" height="81" rx="11"/></g>
+<g text-anchor="middle" fill="#F5FFFC" font-weight="700" font-size="19"><text x="168.5" y="529">SQLite library</text><text x="455.5" y="529">Vector cache</text><text x="742.5" y="529">Ollama</text><text x="1030.5" y="529">MCP stdio</text></g>
+<g text-anchor="middle" fill="#B8CBD6" font-size="14"><text x="168.5" y="553">Compatible database / snapshot</text><text x="455.5" y="553">Fingerprints · E5 embeddings</text><text x="742.5" y="553">Qwen3-4B · local inference</text><text x="1030.5" y="553">Count · PMID detail</text></g>
+<text x="42" y="602" fill="#A7B9CA" font-size="13">PubMed discovery contacts NCBI; all other components run locally. Diagram shows logical modules, not a deployment benchmark.</text>
+</g>
+</svg>

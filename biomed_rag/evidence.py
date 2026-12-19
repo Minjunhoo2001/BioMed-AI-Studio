@@ -41,8 +41,7 @@ class EvidenceRepository:
             for row in rows
         }
 
-def normalize_quote(text):
-    return " ".join(str(text).split()).casefold()
+from .quote_policy import normalize_quote
 
 def build_context(evidence_items, max_total_chars=18000, max_abstract_chars=4500):
     # Keep the exact abstract substring sent to the model for later quote checking.

@@ -37,6 +37,10 @@ class OllamaProvider:
             "Do not invent PMIDs, quotations, statistics, effect sizes, or study details. "
             "If evidence is insufficient, return an empty claims array and explain the limitation. "
             "If studies disagree, report the disagreement in conflicts rather than forcing consensus. "
+            "Write claim text and conflict descriptions in the language of the question (Chinese for Chinese questions). "
+            "Keep every evidence quote verbatim in the original abstract language, never translate it. "
+            "Use short atomic claims; do not attach a numerical result from one study to a different study or sample type. "
+            "Distinguish association from causation and answer only the question asked. "
             "Return only JSON matching the provided schema. A quote appearing in an abstract "
             "does not by itself prove that the quote entails your claim."
         )

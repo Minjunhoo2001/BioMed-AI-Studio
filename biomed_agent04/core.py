@@ -19,6 +19,7 @@ class Research(Args):
 class AgentRequest(Args):
     question: str = Field(min_length=2, max_length=300)
     backend: Literal["direct","mcp"] = "direct"
+    execution_mode: Literal["auto","llm"] = "auto"
 
 class ToolRegistry:
     def __init__(self, retrieval, rag, legacy_tools, mcp_call=None):
@@ -91,14 +92,15 @@ class AgentService:
                 if not isinstance(calls,list): raise ValueError("Invalid tool calls")
             except Exception as exc:
                 status="model_error"; answer=f"Model unavailable or invalid ({type(exc).__name__})."; break
-            messages.append(msg)
+            messages.append({**msg,"content":""} if calls else msg)
             if not calls:
                 # Free text is not validated; only display it as a draft after successful tools.
                 if not any(t["success"] for t in trace):
                     status="no_successful_tool"; answer="没有成功的工具结果，无法验证回答。"
                 else:
                     status="partial" if any(not t["success"] for t in trace) else "completed"
-                    answer=str(msg.get("content") or "")[:4000]
+                    from agent_hardening import clean_draft
+                    answer=clean_draft(msg.get("content"))
                     if not answer: status="empty_answer"
                 break
             if len(trace)+len(calls)>self.max_calls:

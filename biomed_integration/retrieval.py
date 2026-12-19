@@ -10,6 +10,7 @@ from contextlib import closing
 import numpy as np
 import pandas as pd
 from .repository import DatabaseUnavailable
+from .multilingual import has_han, validate_english, LocalQueryRewriter, FixedQuery
 
 class RetrievalUnavailable(Exception):
     pass
@@ -133,10 +134,9 @@ class RetrievalService:
             if self.dense_factory:
                 self.dense=self.dense_factory(self.df); self.index_state="test_double"
             else:
-                from src.semantic_search import SemanticSearch
-                path,state=prepare_index(self.df,self.original_index,self.workspace)
-                self.dense=SemanticSearch(path,device="cpu")
-                self.index_state=state
+                from .incremental import build_dense
+                library_key=hashlib.sha256(str(self.db.resolve()).encode('utf-8')).hexdigest()
+                self.dense,self.index_state=build_dense(self.df,self.workspace/'libraries'/library_key)
         return self.dense
 
     def _reranker(self):
@@ -153,8 +153,7 @@ class RetrievalService:
             if self.rewriter_factory:
                 self.rewriter=self.rewriter_factory()
             else:
-                from src.query_rewriter import QueryRewriter
-                self.rewriter=QueryRewriter(model="qwen3:4b")
+                self.rewriter=LocalQueryRewriter()
         return self.rewriter
 
     def search(self, query, mode, top_k, rewrite=False):
@@ -166,22 +165,36 @@ class RetrievalService:
         with self.lock:
             try:
                 self._corpus()
-                warnings=[]; actual=mode; effective=query
-                chinese=bool(re.search(r"[\u4e00-\u9fff]",query))
+                warnings=[]; requested=mode; effective=query
+                chinese=has_han(query); translated=None
+                # Chinese/mixed queries automatically translate for English lexical models.
+                # Dense keeps the original query. No silent claim of requested mode on failure.
+                if chinese and mode!="dense":
+                    try:
+                        translated=validate_english(self._rewriter().rewrite(query))
+                        warnings.append("Chinese query automatically rewritten for English lexical search; review effective_sparse_query.")
+                    except Exception as exc:
+                        mode="dense"
+                        warnings.append(f"Chinese query rewriting failed ({type(exc).__name__}); dense fallback returned.")
+                actual=mode
                 if mode=="bm25":
-                    if rewrite:
+                    if translated is not None:
+                        effective=translated
+                    elif rewrite:
                         try: effective=self._rewriter().rewrite(query)
                         except Exception:
                             warnings.append("Query rewriting failed; original query used.")
                     if re.search(r"[\u4e00-\u9fff]",effective):
                         warnings.append("Existing BM25 tokenizer is English-oriented; try dense or enable rewrite.")
                     frame=self._bm25().search(effective,top_k=top_k); score="bm25_score"
+                    if translated is not None and frame.empty:
+                        warnings.append("Translated BM25 query returned no lexical hits.")
                 elif mode=="dense":
                     engine=self._dense()
                     frame=engine.search(query,top_k=len(engine.pmids)); score="similarity"
                 else:
                     from src.hybrid_search import HybridSearch
-                    hybrid=HybridSearch(self._bm25(),self._dense(),self._rewriter() if rewrite else None,self.eligible)
+                    hybrid=HybridSearch(self._bm25(),self._dense(),FixedQuery(translated) if translated is not None else (self._rewriter() if rewrite else None),self.eligible)
                     candidate_k=max(50,top_k)
                     if mode=="hybrid":
                         output=hybrid.search(query,top_k=top_k,candidate_k=candidate_k)
@@ -198,8 +211,8 @@ class RetrievalService:
                     effective=output["rewritten_query"]
                     if output.get("rewrite_error"):
                         warnings.append("Query rewriting failed; original query used.")
-                    elif chinese and not rewrite:
-                        warnings.append("Query rewriting disabled; sparse retrieval may miss Chinese terms.")
+                    if translated is not None and output["bm25_hits"].empty:
+                        warnings.append("Translated sparse query returned no lexical hits; fusion uses dense candidates only.")
                 items=[]; seen=set()
                 for record in frame.to_dict("records"):
                     pmid=str(record["pmid"])
@@ -211,7 +224,7 @@ class RetrievalService:
                     seen.add(pmid); meta=self.metadata[pmid]
                     items.append({"rank":len(items)+1,"pmid":pmid,"title":str(meta["title"]),"journal":clean_scalar(meta["journal"]),"year":clean_scalar(meta["year"]),"url":clean_scalar(meta["url"]),"score":value})
                     if len(items)==top_k: break
-                return {"query":query,"effective_sparse_query":effective if mode!="dense" else None,"requested_mode":mode,"actual_mode":actual,"score_type":score,"returned":len(items),"eligible_papers":len(self.eligible),"index_status":self.index_state,"warnings":warnings,"items":items}
+                return {"query":query,"effective_sparse_query":effective if mode!="dense" else None,"requested_mode":requested,"actual_mode":actual,"score_type":score,"returned":len(items),"eligible_papers":len(self.eligible),"index_status":self.index_state,"index_stats":getattr(self.dense,"stats",None),"warnings":warnings,"items":items}
             except (DatabaseUnavailable, RetrievalUnavailable):
                 raise
             except Exception as exc:

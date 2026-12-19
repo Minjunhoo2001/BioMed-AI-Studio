@@ -4,7 +4,8 @@ from .schemas import (
     GeneratedRAGPayload, EvidenceSource, RAGResponse,
     ValidatedClaim, ValidatedConflict, RejectedOutput,
 )
-from .evidence import build_context, normalize_quote
+from .evidence import build_context
+from .quote_policy import verify_item
 from .provider import (
     parse_generated_payload, ModelTimeoutError,
     ModelUnavailableError, InvalidModelOutputError,
@@ -45,30 +46,11 @@ class RAGService:
 
     @staticmethod
     def _validate_quotes(citations, quotes, evidence_by_pmid, require_two=False):
-        if not citations:
-            return False, "No citation PMID was supplied."
-        if require_two and len(set(citations)) < 2:
-            return False, "A conflict note must cite at least two distinct PMIDs."
-        if len(set(citations)) != len(citations):
-            return False, "Duplicate citation PMID."
-        quote_pmids = set()
-        for quote in quotes:
-            pmid = quote.pmid
-            if pmid not in evidence_by_pmid:
-                return False, f"PMID {pmid} is not in the retrieved evidence set."
-            source = evidence_by_pmid[pmid].get("abstract_for_prompt", "")
-            if not source:
-                return False, f"PMID {pmid} has no abstract in the model context."
-            if normalize_quote(quote.quote) not in normalize_quote(source):
-                return False, f"Quoted text does not match the supplied abstract for PMID {pmid}."
-            quote_pmids.add(pmid)
-        missing_quote = set(citations) - quote_pmids
-        extra_quote = quote_pmids - set(citations)
-        if missing_quote:
-            return False, "Every cited PMID must have its own verified quote."
-        if extra_quote:
-            return False, "Evidence quote references a PMID not listed in the citations."
-        return True, "Quote presence verified; semantic entailment not assessed."
+        abstracts = {p: item.get("abstract_for_prompt", "") for p, item in evidence_by_pmid.items()}
+        citation_ok, quote_ok, reason = verify_item(
+            citations, [q.model_dump() for q in quotes], abstracts, require_two=require_two
+        )
+        return citation_ok and quote_ok, reason
 
     def answer(self, request):
         started = time.perf_counter()

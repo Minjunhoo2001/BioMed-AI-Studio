@@ -37,7 +37,7 @@ def test_rag(local):
     c,_=local; r=c.post('/api/v1/rag/answer',json={'question':'oral microbiome','mode':'bm25','top_k':2}); assert r.status_code==200; b=r.json(); assert b['citation_validation_status']=='verified_quote_presence'; assert b['claim_entailment_status']=='not_assessed'
 
 def test_agent(local):
-    c,_=local; r=c.post('/api/v1/agent/run',json={'question':'Count papers','backend':'direct'}); assert r.status_code==200; b=r.json(); assert b['status']=='completed'; assert b['trace'][0]['result']['paper_count']==3; assert b['answer_verification']=='not_assessed'
+    c,_=local; r=c.post('/api/v1/agent/run',json={'question':'Count papers','backend':'direct','execution_mode':'llm'}); assert r.status_code==200; b=r.json(); assert b['status']=='completed'; assert b['trace'][0]['result']['paper_count']==3; assert b['answer_verification']=='not_assessed'
 
 def test_missing_db(tmp_path):
     with pytest.raises(FileNotFoundError): create_app(tmp_path)

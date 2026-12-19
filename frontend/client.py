@@ -60,15 +60,15 @@ class StudioClient:
     def search(self, q, mode='hybrid', top_k=5, rewrite=False):
         q = self._text(q, 300); self._mode(mode, top_k, 50)
         data = self._request('GET', '/api/v1/retrieval/search',
-                             params={'q':q,'mode':mode,'top_k':top_k,'rewrite':str(rewrite).lower()}, timeout=210)
+                             params={'q':q,'mode':mode,'top_k':top_k,'rewrite':str(rewrite).lower()}, timeout=360)
         if not isinstance(data.get('items'), list) or data.get('actual_mode') not in MODES:
             raise APIError('检索响应缺少 items 或 actual_mode。')
         return data
 
     def rag(self, question, mode='hybrid', top_k=5, rewrite=False):
-        question = self._text(question, 500); self._mode(mode, top_k, 10)
+        question = self._text(question, 300); self._mode(mode, top_k, 10)
         data = self._request('POST', '/api/v1/rag/answer',
-                             payload={'question':question,'mode':mode,'top_k':top_k,'rewrite':rewrite}, timeout=420)
+                             payload={'question':question,'mode':mode,'top_k':top_k,'rewrite':rewrite}, timeout=540)
         return check_rag(data)
 
     def agent(self, question, backend='direct'):
@@ -81,11 +81,34 @@ class StudioClient:
         if data.get('research_result') is not None: check_rag(data['research_result'])
         return data
 
+    def pubmed_status(self):
+        return self._request('GET','/api/v1/pubmed/status')
+
+    def pubmed_search(self,query,years,limit,sort):
+        return self._request('POST','/api/v1/pubmed/search',payload={'query':self._text(query,1000),'years':years,'limit':limit,'sort':sort},timeout=650)
+
+    def pubmed_import(self,ids):
+        return self._request('POST','/api/v1/pubmed/import',payload={'pmids':ids},timeout=650)
+
+    def browse(self,q='',year=None,page=1,size=20):
+        params={'q':q,'page':page,'size':size}
+        if year is not None:params['year']=year
+        data=self._request('GET','/api/v1/library/browse',params=params)
+        if not isinstance(data.get('items'),list) or type(data.get('total')) is not int:
+            raise APIError('文献库响应不符合约定。')
+        return data
+
+    def extract(self,pmid=None,text=None):
+        data=self._request('POST','/api/v1/extraction/run',payload={'pmid':pmid,'text':text},timeout=330)
+        if not all(isinstance(data.get(k),list) for k in ('facts','effects','rejected')) or not isinstance(data.get('source'),dict):
+            raise APIError('科研数据提取响应不符合约定。')
+        return data
+
     def contract(self):
         data = self._request('GET','/openapi.json')
         paths = data.get('paths', {})
         expected = {'/health':'get','/ready':'get','/api/v1/retrieval/search':'get',
-                    '/api/v1/rag/answer':'post','/api/v1/agent/run':'post'}
+                    '/api/v1/rag/answer':'post','/api/v1/agent/run':'post','/api/v1/pubmed/status':'get','/api/v1/pubmed/search':'post','/api/v1/pubmed/import':'post','/api/v1/library/browse':'get','/api/v1/extraction/run':'post'}
         return {path: method in paths.get(path,{}) for path,method in expected.items()}
 
 

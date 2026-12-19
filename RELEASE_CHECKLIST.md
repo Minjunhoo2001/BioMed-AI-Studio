@@ -10,3 +10,8 @@
 - [ ] Review public claims, exclude all real data and logs. Decide license yourself.
 - [ ] Commit/tag release candidate; only mark stable v1.0 once acceptance criteria are met.
 - [ ] No public exposure without authentication, rate limits, TLS and deployment review.
+
+- [ ] RC2 real Agent benchmark and manual answer checks
+- [ ] RAG quote verifier consistency and multilingual retrieval
+
+- [ ] RC3 real quote audit and human entailment review

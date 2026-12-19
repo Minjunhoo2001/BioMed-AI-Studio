@@ -25,6 +25,7 @@ class RetrievalResponse(BaseModel):
     returned:int
     eligible_papers:int
     index_status:str
+    index_stats:dict|None=None
     warnings:list[str]
     items:list[RetrievalHit]
 

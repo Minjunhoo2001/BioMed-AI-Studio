@@ -20,3 +20,16 @@ __pycache__/
 .pytest_cache/
 .venv/
 .ipynb_checkpoints/
+
+library_data/
+.rc5_library.json
+
+# Final evaluation outputs (local only)
+evaluation_private/
+benchmark_runtime/
+*_private.json
+*_private.csv
+*release_report.json
+*smoke.json
+environment_inventory.json
+*.zip

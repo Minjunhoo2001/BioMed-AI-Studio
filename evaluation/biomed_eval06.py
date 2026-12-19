@@ -35,7 +35,7 @@ def read_db(path):
         conn.execute('PRAGMA query_only=ON'); conn.row_factory=sqlite3.Row
         return {str(x['pmid']):dict(x) for x in conn.execute('SELECT pmid,title,abstract FROM papers')}
 
-def normalize(s): return ' '.join(str(s or '').split())
+from biomed_rag.quote_policy import normalize_quote as normalize, verify_item
 
 def rag_checks(body, records):
     if not isinstance(body.get('claims'),list) or not isinstance(body.get('conflicts'),list) or not isinstance(body.get('retrieved_pmids'),list) or type(body.get('abstained')) is not bool: raise ValueError('Invalid RAG shape')
@@ -44,9 +44,9 @@ def rag_checks(body, records):
     for kind,items,idskey,textkey in [('claim',body['claims'],'citation_pmids','text'),('conflict',body['conflicts'],'pmids','description')]:
         for i,item in enumerate(items):
             ids=list(map(str,item.get(idskey,[]))); quotes=item.get('evidence_quotes',[]); qids=[str(q.get('pmid','')) for q in quotes]
-            valid=bool(ids) and len(set(ids))==len(ids) and set(ids)==set(qids) and set(ids)<=retrieved&sources&records.keys()
-            quote_ok=[bool(normalize(q.get('quote'))) and normalize(q.get('quote')) in normalize(records.get(str(q.get('pmid')),{}).get('abstract')) for q in quotes]
-            rows.append({'item_id':f'{kind}_{i+1}','kind':kind,'text':item.get(textkey,''),'pmids':ids,'quotes':quotes,'citation_ok':bool(valid),'quote_ok':bool(valid and all(quote_ok)),'n_citations':len(ids),'n_quotes':len(quotes)})
+            abstracts={p:records[p].get('abstract') for p in retrieved & sources & records.keys()}
+            valid, quote_ok, reason = verify_item(ids, quotes, abstracts, require_two=(kind=='conflict'))
+            rows.append({'item_id':f'{kind}_{i+1}','kind':kind,'text':item.get(textkey,''),'pmids':ids,'quotes':quotes,'citation_ok':valid,'quote_ok':quote_ok,'validation_reason':reason,'n_citations':len(ids),'n_quotes':len(quotes)})
     return {'items':rows,'n_items':len(rows),'n_citation_valid':sum(r['citation_ok'] for r in rows),'n_quote_valid':sum(r['quote_ok'] for r in rows),'abstained':body['abstained'],'api_validation_status':body.get('citation_validation_status'),'rejected_count':len(body.get('rejected_outputs',[])),'claim_entailment':'not_assessed'}
 
 def agent_checks(case,body,records,backend):

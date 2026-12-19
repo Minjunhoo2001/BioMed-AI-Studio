@@ -1,170 +1,354 @@
 {
-  "biomed_integration/__init__.py": {
-    "origin": "outputs/module05_integration/biomed_integration/__init__.py",
-    "sha256": "98a92c53c2f12a4f1d465c335346ab19649b24ad56278afc6338527f77525efc",
-    "packaged_sha256": "98a92c53c2f12a4f1d465c335346ab19649b24ad56278afc6338527f77525efc"
+  ".gitignore": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "28a4d6e0ed1abe2a9a40120d7b33d4722283b67e332859ed30f77c45b0f819de"
   },
-  "biomed_integration/main.py": {
-    "origin": "outputs/module05_integration/biomed_integration/main.py",
-    "sha256": "68617a9e1734b340a850dedd2afd4e5b50be2356ed23de84350fda3a3dbcb5f1",
-    "packaged_sha256": "68617a9e1734b340a850dedd2afd4e5b50be2356ed23de84350fda3a3dbcb5f1"
+  "PORTFOLIO.md": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "98144626e5d2dc82908753aec708418445132eaf390e68ac04640f62d23a013f"
   },
-  "biomed_integration/repository.py": {
-    "origin": "outputs/module05_integration/biomed_integration/repository.py",
-    "sha256": "636b8ace6e0f65d8ba025787433707d89f8ac810abf36d62a2d5da9c3e0bbe92",
-    "packaged_sha256": "636b8ace6e0f65d8ba025787433707d89f8ac810abf36d62a2d5da9c3e0bbe92"
+  "README.md": {
+    "origin": "rc8.2_showcase",
+    "packaged_sha256": "4f2c64b22a168a569956b480390b7ba658a964d9dfb42a5bd986fa665291eed9"
   },
-  "biomed_integration/service.py": {
-    "origin": "outputs/module05_integration/biomed_integration/service.py",
-    "sha256": "28b9c40746506c90b9010995c0312efd31637a5331085d3bd32f595ce8da09b8",
-    "packaged_sha256": "28b9c40746506c90b9010995c0312efd31637a5331085d3bd32f595ce8da09b8"
+  "README_CN.md": {
+    "origin": "rc8.2_showcase",
+    "packaged_sha256": "49aaec63804a1abba94034936a60a994e48c07b4bfd186f6bfa29367fac661c6"
   },
-  "biomed_integration/retrieval.py": {
-    "origin": "outputs/module05_integration/biomed_integration/retrieval.py",
-    "sha256": "b19ca2c9a1dfd5d0babc047d1eb29a4c650f8ee987b671ee7d0e8f268505b18e",
-    "packaged_sha256": "b19ca2c9a1dfd5d0babc047d1eb29a4c650f8ee987b671ee7d0e8f268505b18e"
+  "RELEASE_CHECKLIST.md": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "78bcee41ceb687cb9be1e8e20bce28094cf529a4e197d4b1b036560ce7946f0a"
   },
-  "biomed_integration/retrieval_app.py": {
-    "origin": "outputs/module05_integration/biomed_integration/retrieval_app.py",
-    "sha256": "206a4380fb0ed55f87afa5a28297e5917a703a2050b30b2849097d181a23074c",
-    "packaged_sha256": "206a4380fb0ed55f87afa5a28297e5917a703a2050b30b2849097d181a23074c"
+  "agent_hardening.py": {
+    "origin": "hardening",
+    "packaged_sha256": "077b7a69ce4de3e06e3ee5e78c25eb286570c054378c54b51f53b9eef52f2361"
   },
-  "biomed_rag/__init__.py": {
-    "origin": "outputs/module05_lesson03_rag_integration_v2/biomed_rag/__init__.py",
-    "sha256": "7655e0d095d1eb1d0afc7918f27db03ab31794a967e96fcb83cb64afce8bc4e5",
-    "packaged_sha256": "7655e0d095d1eb1d0afc7918f27db03ab31794a967e96fcb83cb64afce8bc4e5"
+  "agent_provider_rc2.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "843c95853005c76b89e0a4b95466804c8c75af600b7583b5e19b5ed22e1a67f0"
   },
-  "biomed_rag/schemas.py": {
-    "origin": "outputs/module05_lesson03_rag_integration_v2/biomed_rag/schemas.py",
-    "sha256": "4a185d984b8912a0b75fcdef58800ce67a952ad1003de2e2fd9209daf50c826a",
-    "packaged_sha256": "4a185d984b8912a0b75fcdef58800ce67a952ad1003de2e2fd9209daf50c826a"
+  "benchmark_agent_rc2.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "10eceb5b7c6a96c531c68fbd1951357c3259ec14ba9e6ef44ec43d70a4ece9bf"
   },
-  "biomed_rag/evidence.py": {
-    "origin": "outputs/module05_lesson03_rag_integration_v2/biomed_rag/evidence.py",
-    "sha256": "9e17935944b13d9cedfb96e2dd5d2244ab1aee2588e7e46989364182f1fdfe29",
-    "packaged_sha256": "9e17935944b13d9cedfb96e2dd5d2244ab1aee2588e7e46989364182f1fdfe29"
+  "benchmark_multilingual_rc4.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "2a15665d380b898d1c422313316e73ca31bff9d579185528b98b8d22ee1d94e2"
   },
-  "biomed_rag/provider.py": {
-    "origin": "outputs/module05_lesson03_rag_integration_v2/biomed_rag/provider.py",
-    "sha256": "c6602ba475469583468f86c3ccea4574071feed2a2eb2768ff9d1a5560acccb1",
-    "packaged_sha256": "c6602ba475469583468f86c3ccea4574071feed2a2eb2768ff9d1a5560acccb1"
+  "benchmark_rag_rc3.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "b5b4661ea017b763802d51a543a0fae68c351c6e1914dcf764321e3ddfe75b32"
   },
-  "biomed_rag/service.py": {
-    "origin": "outputs/module05_lesson03_rag_integration_v2/biomed_rag/service.py",
-    "sha256": "6d1afdb8a26ef2a1399062483d031c15f40dd129c8b154f72a93a10ddbcc0258",
-    "packaged_sha256": "6d1afdb8a26ef2a1399062483d031c15f40dd129c8b154f72a93a10ddbcc0258"
-  },
-  "biomed_rag/api.py": {
-    "origin": "outputs/module05_lesson03_rag_integration_v2/biomed_rag/api.py",
-    "sha256": "0b7057e18e449d44eba628c3961932bf9783c4f494c4d581d4acd83302a2273d",
-    "packaged_sha256": "0b7057e18e449d44eba628c3961932bf9783c4f494c4d581d4acd83302a2273d"
+  "benchmark_rag_rc4.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "7e0e53ee4aceb8bda17c721ec6b0e36b427d065891d3d745f028e7f828d55d0e"
   },
   "biomed_agent04/__init__.py": {
-    "origin": "outputs/module05_lesson04_agent_integration/biomed_agent04/__init__.py",
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "origin": "verified_previous_final",
     "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "biomed_agent04/core.py": {
-    "origin": "outputs/module05_lesson04_agent_integration/biomed_agent04/core.py",
-    "sha256": "4e7fed06e1ba5c02b07bc247c7450349f36793e0f0dcd048f20c27fa937a800f",
-    "packaged_sha256": "4e7fed06e1ba5c02b07bc247c7450349f36793e0f0dcd048f20c27fa937a800f"
+    "origin": "hardening",
+    "packaged_sha256": "095da89b06030200cc26299962f204ca2247339a6c2c40a71da53c1051b93779"
   },
   "biomed_agent04/mcp_bridge.py": {
-    "origin": "outputs/module05_lesson04_agent_integration/biomed_agent04/mcp_bridge.py",
-    "sha256": "6474c3458d48fd4a38b0a52390298daa42c26d323e9564acf698d726ef479ce5",
+    "origin": "verified_previous_final",
     "packaged_sha256": "6474c3458d48fd4a38b0a52390298daa42c26d323e9564acf698d726ef479ce5"
   },
-  "src/bm25_search.py": {
-    "origin": "src/bm25_search.py",
-    "sha256": "161e9cf690469e38e1dbd3c24304e40fdd5b17f22468dbb1a91d1107947b76e1",
-    "packaged_sha256": "161e9cf690469e38e1dbd3c24304e40fdd5b17f22468dbb1a91d1107947b76e1"
+  "biomed_integration/__init__.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "98a92c53c2f12a4f1d465c335346ab19649b24ad56278afc6338527f77525efc"
   },
-  "src/semantic_search.py": {
-    "origin": "src/semantic_search.py",
-    "sha256": "939d0b669ebd0d18dfd06d73f81d406dbc628fea4dfe8940170ba898d46a1aa7",
-    "packaged_sha256": "939d0b669ebd0d18dfd06d73f81d406dbc628fea4dfe8940170ba898d46a1aa7"
+  "biomed_integration/incremental.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "f6b2c9842d3b381ffebdab3cef9562522a5d4117373ef903744c25691cebd56d"
   },
-  "src/hybrid_search.py": {
-    "origin": "src/hybrid_search.py",
-    "sha256": "ad41d3b25b2900ed5d3f709c5daab23f32815a0d90f3e503b5d412010d5a56bf",
-    "packaged_sha256": "ad41d3b25b2900ed5d3f709c5daab23f32815a0d90f3e503b5d412010d5a56bf"
+  "biomed_integration/main.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "68617a9e1734b340a850dedd2afd4e5b50be2356ed23de84350fda3a3dbcb5f1"
   },
-  "src/reranker.py": {
-    "origin": "src/reranker.py",
-    "sha256": "fee63a2628e39f5b7e72e54ab4a95ebdb3dac82ce3a25f303db00fb5a9deb8f5",
-    "packaged_sha256": "fee63a2628e39f5b7e72e54ab4a95ebdb3dac82ce3a25f303db00fb5a9deb8f5"
+  "biomed_integration/multilingual.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "2ab039f7e5f5c1b544619192ee9135562db2e030e0c311823ad6b2af16f3e8b6"
   },
-  "src/query_rewriter.py": {
-    "origin": "src/query_rewriter.py",
-    "sha256": "fefff3b031dbd4a1ca41fbcae52292b1cc5a7311a42a604ec946a46644ffcede",
-    "packaged_sha256": "fefff3b031dbd4a1ca41fbcae52292b1cc5a7311a42a604ec946a46644ffcede"
+  "biomed_integration/repository.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "636b8ace6e0f65d8ba025787433707d89f8ac810abf36d62a2d5da9c3e0bbe92"
   },
-  "src/agent_tools.py": {
-    "origin": "src/agent_tools.py",
-    "sha256": "5f0ca57ed068ff5fdc1ad0cbcb59c304c28fa22c610c045010af0160fff8c696",
-    "packaged_sha256": "5f0ca57ed068ff5fdc1ad0cbcb59c304c28fa22c610c045010af0160fff8c696"
+  "biomed_integration/retrieval.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "f8fe45053a53d57d77724b29c4c1f8c64ba542b1fc8ecbafc3203819418a96b5"
   },
-  "frontend/client.py": {
-    "origin": "outputs/module05_lesson05_frontend/client.py",
-    "sha256": "606233d75a1bc3d666373a5433c6012d43158ca478d6f84fe538e783d27bb488",
-    "packaged_sha256": "606233d75a1bc3d666373a5433c6012d43158ca478d6f84fe538e783d27bb488"
+  "biomed_integration/retrieval_app.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "ef65ff97970827fbefbce959a118fe3842d2b03b0969ea5535ecab64f330aaa7"
   },
-  "frontend/studio.py": {
-    "origin": "outputs/module05_lesson05_frontend/studio.py",
-    "sha256": "67016089cbc1395f7a473d97c0f05b7011e3159993fdefade05539bee73ab02e",
-    "packaged_sha256": "d816d65e4eedf84470f0acd553c405d617fe709b6adccb2d2f133c8afc64a987"
+  "biomed_integration/service.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "28b9c40746506c90b9010995c0312efd31637a5331085d3bd32f595ce8da09b8"
+  },
+  "biomed_rag/__init__.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "7655e0d095d1eb1d0afc7918f27db03ab31794a967e96fcb83cb64afce8bc4e5"
+  },
+  "biomed_rag/api.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "0b7057e18e449d44eba628c3961932bf9783c4f494c4d581d4acd83302a2273d"
+  },
+  "biomed_rag/evidence.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "593df66daf00a04cea4167d5c8f48a627c7f5ab41df506cd250eddfa5186e544"
+  },
+  "biomed_rag/provider.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "137bf58b82f0992f6d89133d15b1c7da29503ab1612b1ce66fdfd9a0e638fbcf"
+  },
+  "biomed_rag/quote_policy.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "06403611f8ebc4ed1435fe7c5cd7e43570d9670bf23b5322d26c2d0c90798d6a"
+  },
+  "biomed_rag/schemas.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "740b9b3c25784d6b63c56d1f88783b32ef75e0b67ab70ede9ff6d2e40dfabffe"
+  },
+  "biomed_rag/service.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "a8954b3abb7ce77b7eb2d5dccfb6488d290db1630d3a680b830e62a319734366"
+  },
+  "docs/EVALUATION.md": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "7774abebdc183679b84e3be1293d592b6683d7a3f7884262ffb903691a65c3cf"
+  },
+  "docs/HARDENING.md": {
+    "origin": "hardening",
+    "packaged_sha256": "e4464ffbd1c200278d81966625f29ee481761f3093e5588cde1b3a73f6688b97"
+  },
+  "docs/REPRODUCIBILITY.md": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "268ee726780429cc7432e93870e2b8bedea4193bce60ded48c41a841d3490cab"
+  },
+  "docs/UI_PREVIEW.md": {
+    "origin": "rc8.2_showcase",
+    "packaged_sha256": "f6d8856b25fa862a9c4925a617d2e13bd2499c4d7983d43289b511d42f217e5a"
+  },
+  "docs/assets/architecture.svg": {
+    "origin": "rc8.2_ui_preview",
+    "packaged_sha256": "b94d5a393720862f77ce3651d8bcd154e4b2b1b1152051a08cc2a92408eb16bd"
+  },
+  "docs/assets/banner.svg": {
+    "origin": "rc8.2_ui_preview",
+    "packaged_sha256": "7034ab76769ad9f7ab9add2ccd95ec1038666c88b0dfac6c980ff41be47fbeef"
+  },
+  "docs/assets/logo.svg": {
+    "origin": "rc8.2_ui_preview",
+    "packaged_sha256": "86dada93f81bf1abe18a0f13f1e95f446f71c86f08bf4e7b9c9e083a17626c60"
+  },
+  "docs/screenshots/agent.webp": {
+    "origin": "developer_ui_screenshot",
+    "packaged_sha256": "7e81377cb2acd8a8d4c02031d3e14248026d5264a2b822ae54ec2733f280a434"
+  },
+  "docs/screenshots/extraction.webp": {
+    "origin": "developer_ui_screenshot",
+    "packaged_sha256": "2aafe8044f31c44f84e6a614e5139e6c4b53154b85d1aacc23c96288c331290d"
+  },
+  "docs/screenshots/library.webp": {
+    "origin": "developer_ui_screenshot",
+    "packaged_sha256": "79bfeee1acc0e6dc51e8002ab0fbfefa83253ad0fcaafa0f78ed73bfc349ee67"
+  },
+  "docs/screenshots/pubmed.webp": {
+    "origin": "developer_ui_screenshot",
+    "packaged_sha256": "007065bd3f66c302a4569afc48034e30184424980126b2bcdbafb2d9649f2cb0"
+  },
+  "docs/screenshots/research-qa.webp": {
+    "origin": "developer_ui_screenshot",
+    "packaged_sha256": "d69f94611328264a2a28735c75a9afa25d277769e4ea2244a2229711a5ee8978"
+  },
+  "docs/screenshots/system-status.webp": {
+    "origin": "developer_ui_screenshot",
+    "packaged_sha256": "d58b0ed89a21c78c1fad7b95c16a82a73f532fa90848a2aad37eb3f2ce85dd4f"
+  },
+  "docs/screenshots/workspace.webp": {
+    "origin": "developer_ui_screenshot",
+    "packaged_sha256": "14d393946a3cd015c3f92057ff643f37aa5bf26ed4d2989800a13005d97a01f0"
   },
   "evaluation/biomed_eval06.py": {
-    "origin": "outputs/module05_lesson06_evaluation/biomed_eval06.py",
-    "sha256": "194ebad259c75b73b4c0a651994ff3ec27b98d2aed7c847c1ce5c2bb0f5536d4",
-    "packaged_sha256": "194ebad259c75b73b4c0a651994ff3ec27b98d2aed7c847c1ce5c2bb0f5536d4"
+    "origin": "verified_previous_final",
+    "packaged_sha256": "8aa5a4795ddeaa061278b1271f0a74ec7795f077a251a22f1824586a6409146a"
   },
-  ".gitignore": {
-    "origin": "generated_in_release",
-    "packaged_sha256": "4dc6251cd54d412141299854f2c63f8a70c548d8a9afd06fa073300b98b46dc4"
+  "evaluation/score_human_rc3.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "2a301adbabc8e045d2f355d24abf139d1b3167d3c7120d0b6904929dceba97af"
   },
-  "PORTFOLIO.md": {
-    "origin": "generated_in_release",
-    "packaged_sha256": "153756a264d662091dfc5b446b05972b2db1dd7952f212f9c38bb96c77e967bf"
+  "extraction_provider_hardened.py": {
+    "origin": "hardening",
+    "packaged_sha256": "93a60a11ee2ff6824e7075321cce78eb5336570f5d17a438c5be37abec5e9a3f"
   },
-  "README.md": {
-    "origin": "generated_in_release",
-    "packaged_sha256": "720d14ef63fb06d1db3d9fd0fdc814f552a06d377cbc108f634a5c898df34d09"
+  "extraction_rc8.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "654a52862490a1de037a7cf462927bea1b30938f27ff278176533702fd469a7d"
   },
-  "RELEASE_CHECKLIST.md": {
-    "origin": "generated_in_release",
-    "packaged_sha256": "6b46665105a0308628eb2ec5e41c74704faead815db04c515908c15f4b087c8d"
+  "final_benchmark.py": {
+    "origin": "hardening",
+    "packaged_sha256": "e029900f29587215e0eebddacc72c755f64274cef4b3de21d380ebb3d78271ce"
+  },
+  "frontend/.streamlit/config.toml": {
+    "origin": "rc8.2_ui_preview",
+    "packaged_sha256": "20eec07d43f214737af46d18ba5dd7ca487e0312b317b52a96efc8b769f7f00f"
+  },
+  "frontend/client.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "50ab80b28311268b6875c5f2519929af5f3fcb4cf083d358bb1410af6547b598"
+  },
+  "frontend/extraction_page_rc8.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "66aabcbe257bbcfc63966df00c51c5e7ae19a627d263e144dc7756b2ebb005cd"
+  },
+  "frontend/extraction_page_rc81.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "332cb12b43cf692adef5bff7d23ef84c1c93953935f13ca6245990b3a7f3bf34"
+  },
+  "frontend/pubmed_page.py": {
+    "origin": "rc8.2_ui_preview",
+    "packaged_sha256": "2fc4d1593a46c8806b36fc81dba0ab15192b19a2c150c761bb3a144bb84d3783"
+  },
+  "frontend/studio.css": {
+    "origin": "rc8.2_ui_preview",
+    "packaged_sha256": "470c1078994c39b5fe3da3028e9af4772bfb065fadef79a4113feccd4841071f"
+  },
+  "frontend/studio.py": {
+    "origin": "rc8.2_ui_preview",
+    "packaged_sha256": "221f46c26ce0176fa176a189340a8dbbcbb9f77e56b09cba12c08ff42e8c1791"
+  },
+  "frontend/theme.py": {
+    "origin": "rc8.2_ui_preview",
+    "packaged_sha256": "fa59ee2b8f2d2f2d34df98abaf9622f796472009d763aa92947a446728e323a4"
+  },
+  "frontend/workspace_rc7.py": {
+    "origin": "rc8.2_ui_preview",
+    "packaged_sha256": "fbb78fb0c91a79b9cc1605734934df0c07dff4062a9e8d80cbdebb54a3ac7a72"
+  },
+  "hardening_benchmark.py": {
+    "origin": "hardening",
+    "packaged_sha256": "58fbff5ebeeb126dcee6681f995dd25fd33867bc253676386563447690a8df96"
+  },
+  "hybrid_rc81.py": {
+    "origin": "hardening",
+    "packaged_sha256": "51e7de4df2a8e69e2ea5ced8c8f5dbeccf0ff468109d5d949cf0ab89268fd931"
   },
   "launch_studio.py": {
-    "origin": "generated_in_release",
+    "origin": "verified_previous_final",
     "packaged_sha256": "f27ba07d715f283fc0b24345681a7c7e2aff51bd549013791fa5b42152fa39bd"
   },
+  "library_rc7.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "342ea006f2f855156be2da749753a92b02a19d6fd1a079aaa2462669acf8db85"
+  },
   "make_demo_data.py": {
-    "origin": "generated_in_release",
+    "origin": "verified_previous_final",
     "packaged_sha256": "a5194cdb8a5b72c58ae4f645ce5f7ccd7e17cb5e980fbf1779d20ef61ddfe8b9"
   },
   "mcp_server.py": {
-    "origin": "generated_in_release",
+    "origin": "verified_previous_final",
     "packaged_sha256": "ae87d6c778fa34ea7c66f9b1083540f87235fd07c044cf957d4919e91eb972c9"
   },
+  "pubmed_live.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "94bf8c63cddb17df0509d5dc51f154e0f9b88ccda0f58fec1dbcfbe1851dfa10"
+  },
   "release_api.py": {
-    "origin": "generated_in_release",
-    "packaged_sha256": "c7d1ac3cf86757eb0da6f68be84c76e6359b67cbf764d97c6d23d63a71464cee"
+    "origin": "hardening",
+    "packaged_sha256": "a5afc3c214567667c3c02c5654f6f559d1c28ba12395408e57a15603670b5227"
   },
   "requirements.txt": {
-    "origin": "generated_in_release",
+    "origin": "verified_previous_final",
     "packaged_sha256": "9a4fc607946bd1b2a288bc45e6b6287a3a2be987f4748fe228ca2ff4d49d082e"
   },
+  "smoke_incremental_rc6.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "ed6df6dafc51079af0e4bd0d82c3e6dc33792d477bf64a3aa68092f618e3b9ef"
+  },
+  "smoke_pubmed_rc5.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "3fb6da798ef56c17c6e5597d3cd70d92b8bc3b1631e697f844cdb93d06ef58e6"
+  },
   "smoke_release.py": {
-    "origin": "generated_in_release",
+    "origin": "verified_previous_final",
     "packaged_sha256": "9ac809327399d1f3748d7adf8ebdf7b1a806cb5e9b97a0a5a2f58f9be1d387d3"
   },
   "src/__init__.py": {
-    "origin": "generated_in_release",
+    "origin": "verified_previous_final",
     "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
+  "src/agent_tools.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "5f0ca57ed068ff5fdc1ad0cbcb59c304c28fa22c610c045010af0160fff8c696"
+  },
+  "src/bm25_search.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "161e9cf690469e38e1dbd3c24304e40fdd5b17f22468dbb1a91d1107947b76e1"
+  },
+  "src/hybrid_search.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "ad41d3b25b2900ed5d3f709c5daab23f32815a0d90f3e503b5d412010d5a56bf"
+  },
+  "src/query_rewriter.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "fefff3b031dbd4a1ca41fbcae52292b1cc5a7311a42a604ec946a46644ffcede"
+  },
+  "src/reranker.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "fee63a2628e39f5b7e72e54ab4a95ebdb3dac82ce3a25f303db00fb5a9deb8f5"
+  },
+  "src/semantic_search.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "939d0b669ebd0d18dfd06d73f81d406dbc628fea4dfe8940170ba898d46a1aa7"
+  },
+  "tests/test_agent_rc2.py": {
+    "origin": "hardening",
+    "packaged_sha256": "d2b12bd3a313c89a4eeceaf19c6f3bd48af299dbf7452f5a97fedcf61e0df61b"
+  },
+  "tests/test_extraction_rc8.py": {
+    "origin": "hardening",
+    "packaged_sha256": "7dfc80d29697b11ae553c6409227e5ab1c2156b5d5258f28684812f5f898e462"
+  },
+  "tests/test_final_benchmark.py": {
+    "origin": "hardening",
+    "packaged_sha256": "33774ecd6e3c8fef2ee5c87ef812c7aec850c70d26f50c639f2a289742b23750"
+  },
+  "tests/test_hardening.py": {
+    "origin": "hardening",
+    "packaged_sha256": "3f39cad2cc9f9c0223f5a63655190e5f39ce4ed969b3401e8cd34e3813514cfb"
+  },
+  "tests/test_hybrid_rc81.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "cd4f1b73edf81e39da07e38a7dced73ffbf8bb77dd6f1995cb296b4e138496fd"
+  },
+  "tests/test_incremental_rc6.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "512790fa0b1a1cd0aef890638b17cddd7424f32e05cf89208609065c9c8520e0"
+  },
+  "tests/test_multilingual_rc4.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "6053dfe4944c1b66a6057cfdafdf2b5c13562b0c6d33eb0e2bbda40f76a959e7"
+  },
+  "tests/test_pubmed_rc5.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "c984de9c83a488a16ce8c1d3c926c8a0ad9cd68273b5175952cb4dfbb0f53621"
+  },
+  "tests/test_rag_rc3.py": {
+    "origin": "verified_previous_final",
+    "packaged_sha256": "618747041d4900036cd8a24aadbd37e93ea7c5edc85f409f09767b5e1549c112"
+  },
   "tests/test_release.py": {
-    "origin": "generated_in_release",
-    "packaged_sha256": "bc8720aa8eae7f32e9e9666c376421fa936d8d86d4761eaf74b636951f3bebd9"
+    "origin": "hardening",
+    "packaged_sha256": "6d9074cb09c6d15ce3de58b7cb8264a0c75af25b5e9ded47a21d4cf242d3be97"
+  },
+  "tests/test_workspace_rc7.py": {
+    "origin": "hardening",
+    "packaged_sha256": "613ed25eb7fd055b4ce46421210f772c994cc208c47498ba938ef81b460d935f"
+  },
+  "tests/ui_preview_smoke.py": {
+    "origin": "rc8.2_ui_preview",
+    "packaged_sha256": "7df90411ed3f77fc7a3054a9f204403382dc1ca3e65bee88ce7ea3982cf1fe09"
   }
 }

@@ -5,7 +5,7 @@ from pydantic import BaseModel, Field, field_validator
 RetrievalMode = Literal["bm25", "dense", "hybrid", "rerank"]
 
 class RAGRequest(BaseModel):
-    question: str = Field(min_length=2, max_length=500)
+    question: str = Field(min_length=2, max_length=300)
     mode: RetrievalMode = "hybrid"
     top_k: int = Field(default=5, ge=1, le=10)
     rewrite: bool = False
