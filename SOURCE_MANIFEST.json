@@ -8,12 +8,12 @@
     "packaged_sha256": "98144626e5d2dc82908753aec708418445132eaf390e68ac04640f62d23a013f"
   },
   "README.md": {
-    "origin": "rc8.2_showcase",
-    "packaged_sha256": "4f2c64b22a168a569956b480390b7ba658a964d9dfb42a5bd986fa665291eed9"
+    "origin": "bilingual_showcase",
+    "packaged_sha256": "1036dd718233109d62e3a75d71931826e8e6f8f147624e12cd763faacdccf216"
   },
   "README_CN.md": {
-    "origin": "rc8.2_showcase",
-    "packaged_sha256": "49aaec63804a1abba94034936a60a994e48c07b4bfd186f6bfa29367fac661c6"
+    "origin": "bilingual_showcase",
+    "packaged_sha256": "31c3149e984a6c9865fe59aa099bba85fa776062746e1d70d5a0d46050724a95"
   },
   "RELEASE_CHECKLIST.md": {
     "origin": "verified_previous_final",

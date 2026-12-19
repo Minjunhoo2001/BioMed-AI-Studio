@@ -2,7 +2,7 @@
   <img src="docs/assets/banner.svg" alt="BioMed AI Studio — 从医学文献到证据" width="100%">
   <p><b>生物医学文献发现、证据问答与流行病学数据提取的一体化本地工作台。</b></p>
   <p><code>v1.0-rc8.2</code> · <code>Python</code> · <code>FastAPI</code> · <code>Streamlit</code> · <code>Ollama</code></p>
-  <a href="README.md">English</a> · <a href="#真实界面">界面</a> · <a href="#核心功能">核心功能</a> · <a href="#技术架构">技术架构</a> · <a href="#快速开始">快速开始</a> · <a href="#评估与限制">评估与限制</a>
+  <a href="README.md">中英双语首页 / Bilingual home</a> · <a href="#真实界面">界面</a> · <a href="#核心功能">核心功能</a> · <a href="#技术架构">技术架构</a> · <a href="#快速开始">快速开始</a> · <a href="#评估与限制">评估与限制</a>
 </div>
 
 ## 项目简介
